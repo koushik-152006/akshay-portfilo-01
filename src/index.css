@@ -1,0 +1,70 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:linear-gradient(135deg,#020617,#1e293b,#020617);
+color:white;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#020617;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:18px;
+}
+
+.navbar a:hover{
+color:#38bdf8;
+}
+
+/* Hero section */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+color:#38bdf8;
+}
+
+.hero p{
+width:600px;
+color:#cbd5f5;
+}
+
+/* Cards */
+
+.card-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+width:300px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
